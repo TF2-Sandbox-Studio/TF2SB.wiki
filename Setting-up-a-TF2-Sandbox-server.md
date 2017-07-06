@@ -2,7 +2,7 @@ This tutorial will help guide you through the steps in installing the TF2 Sandbo
 
 This tutorial will assume that you have already had at least some experience in installing files into servers.
 
-# Step 1: Installing the plugin
+## Step 1: Installing the plugin
 
 **Extensions:**
 * [TF2Items](https://builds.limetech.io/?p=tf2items)
