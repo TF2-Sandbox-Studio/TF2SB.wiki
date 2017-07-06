@@ -26,6 +26,7 @@ At the end of the file, add a new line:
 "propaliasname", "models/your/models/location/file.mdl", "prop_dynamic_override", "Prop Name"
 
 **For example:**
+
 "antlionhill", "models/props_wasteland/antlionhill.mdl", "prop_dynamic_override", "Antlion Hill"
 
 * "antlionhill" stands for the prop alias, it must not be the same, or they won't spawn.
