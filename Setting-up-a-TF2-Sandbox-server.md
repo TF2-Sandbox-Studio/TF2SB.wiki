@@ -29,7 +29,7 @@ At the end of the file, add a new line:
 
 "antlionhill", "models/props_wasteland/antlionhill.mdl", "prop_dynamic_override", "Antlion Hill"
 
-* "antlionhill" stands for the prop alias, it must not be the same, or they won't spawn.
+* "antlionhill" stands for the prop alias, it must not be conflict with other props name, or they won't spawn.
 * "models/props_wasteland/antlionhill.mdl" stands for your model location.
 * "prop_dynamic_override" stands for props type, we do not give you support for any other props type.
 * "Antlion Hill" stands for the name of the prop should show on the spawn menu, as well after spawn. **If this is not filled, it'll be blank.**
