@@ -16,3 +16,19 @@ Download the plugin files from the latest release [here](https://github.com/Danc
 
 If you want to change your game description, install:
 * [SteamWorks GameDesc Override](https://forums.alliedmods.net/showthread.php?p=2232352)
+
+## Step 2 (optional): Customize your props list
+
+Open configs/buildmod/props.ini file using Notepad++ or any text editor programs. **DO NOT OPEN WITH WINDOWS NOTEPAD!**
+
+At the end of the file, add a new line:
+
+"propaliasname", "models/your/models/location/file.mdl", "prop_dynamic_override", "Prop Name"
+
+**For example:**
+"antlionhill", "models/props_wasteland/antlionhill.mdl", "prop_dynamic_override", "Antlion Hill"
+
+* "antlionhill" stands for the prop alias, it must not be the same, or they won't spawn.
+* "models/props_wasteland/antlionhill.mdl" stands for your model location.
+* "prop_dynamic_override" stands for props type, we do not give you support for any other props type.
+* "Antlion Hill" stands for the name of the prop should show on the spawn menu, as well after spawn. **If this is not filled, it'll be blank.**
