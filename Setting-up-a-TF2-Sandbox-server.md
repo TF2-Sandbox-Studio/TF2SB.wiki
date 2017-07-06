@@ -33,3 +33,5 @@ At the end of the file, add a new line:
 * "models/props_wasteland/antlionhill.mdl" stands for your model location.
 * "prop_dynamic_override" stands for props type, we do not give you support for any other props type.
 * "Antlion Hill" stands for the name of the prop should show on the spawn menu, as well after spawn. **If this is not filled, it'll be blank.**
+
+After done, reload BuildMod_Creator and BuildMod_SimpleMenu and you should be ready to go!
