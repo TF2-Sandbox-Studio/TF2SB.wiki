@@ -1,3 +1,1 @@
-Everything should compile fine with SourceMod 1.8 Compiler.
-
-But as for the Physics Gun, you need to use SourceMod 1.6 Compiler.
+Compile only with 1.6 compiler, 1.8 compilers will split errors from stocklib.inc, which i'm lazy to fix.
