@@ -10,12 +10,9 @@ This tutorial will assume that you have already had at least some experience in 
 * [VPhysics](https://builds.limetech.io/?project=vphysics)
 
 **Plugins:**
-* [[Optional] SteamWorks GameDesc Override](https://forums.alliedmods.net/showthread.php?p=2232352)
+* [[Optional] TF2Items GiveWeapon](https://forums.alliedmods.net/showthread.php?p=1337899)
 
 Download the plugin files from the latest release [here](https://github.com/Danct12/TF2SB), then extract all the files into your sourcemod folder. If you don't know where to extract it, it is the folder where the "sourcemod" folder is located. If asked to replace, then select Yes.
-
-If you want to change your game description, install:
-* [SteamWorks GameDesc Override](https://forums.alliedmods.net/showthread.php?p=2232352)
 
 ## Step 2 (optional): Customize your props list
 
