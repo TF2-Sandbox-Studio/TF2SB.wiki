@@ -6,6 +6,8 @@ Welcome to the TF2 Sandbox Wiki! Any specific coding questions, comments, and in
 ## Useful links:
 [Frequently Asked Questions](https://github.com/Danct12/TF2SB/wiki/FAQ)
 
+[List of Convars and Commands](https://github.com/Danct12/TF2SB/wiki/List-of-Convars-and-Commands)
+
 [Compiling Note](https://github.com/Danct12/TF2SB/wiki/Compling-Note)
 
 ## Download links:
@@ -14,11 +16,9 @@ Welcome to the TF2 Sandbox Wiki! Any specific coding questions, comments, and in
 ## Special Thanks:
 **DaRkWoRlD** - for starting up this idea, all it was begin from Half-Life 2 Deathmatch.
 
-**муѕт** - for creating official servers for TF2 Sandbox.
-
 **TESTBOT#7** - for supporting this mod idea, giving me some inspirations and ideas as well.
 
-
+**SomePanns** - for helping me with some stuffs, as long with TF2SB Website template!
 
 
 And to all the people who volunteered to test this out from the beginning:
