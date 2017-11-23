@@ -6,7 +6,7 @@ This tutorial will assume that you have already had at least some experience in 
 
 **Extensions:**
 * [TF2Items](https://builds.limetech.io/?p=tf2items)
-* [(Optional) SteamWorks](http://users.alliedmods.net/~kyles/builds/SteamWorks/)
+* [SteamWorks](http://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [VPhysics](https://builds.limetech.io/?project=vphysics)
 
 **Plugins:**
